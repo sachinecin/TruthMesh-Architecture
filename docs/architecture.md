@@ -58,3 +58,28 @@ This repository includes a tiny prototype (no external deps) that demonstrates C
 ## References
 
 - This repo: prototype primitives and design notes.
+
+## Causal Graph (Mermaid)
+
+```mermaid
+classDiagram
+	class SemanticWave {
+		+String content
+		+float entropy_score
+		+Hash provenance_id
+		+verify_lineage()
+	}
+	class LogicBand {
+		+List[Operators] reasoning_chain
+		+validate_syntax()
+	}
+	class FactBand {
+		+List[Entities] named_entities
+		+check_vector_db()
+	}
+
+	SemanticWave <|-- LogicBand
+	SemanticWave <|-- FactBand
+	SemanticWave : +Result is_verified
+```
+

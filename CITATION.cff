@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use TruthMesh, please cite it as below."
+title: "TruthMesh: Deterministic Signal-Check Architecture"
+authors:
+  - family-names: "sachinecin"
+    given-names: ""
+date-released: 2025-11-27
+url: "https://github.com/sachinecin/TruthMesh-Architecture"
