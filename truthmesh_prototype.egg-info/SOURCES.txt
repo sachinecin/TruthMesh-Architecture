@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+setup.cfg
+truthmesh/__init__.py
+truthmesh/cph.py
+truthmesh/fusion.py
+truthmesh/ssd.py
+truthmesh_prototype.egg-info/PKG-INFO
+truthmesh_prototype.egg-info/SOURCES.txt
+truthmesh_prototype.egg-info/dependency_links.txt
+truthmesh_prototype.egg-info/top_level.txt

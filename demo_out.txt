@@ -1,0 +1,12 @@
+Claim: The Eiffel Tower is 324 meters tall.
+Computed Causal Hash: 86e8c14161178328bfb63e668246b430d974dfdd92e6c0501eb8aef5898454c6
+CPH validation: PASS
+SSD bands:
+  logic: ['The Eiffel Tower is 324 meters tall.']
+  facts: ['The Eiffel Tower is 324 meters tall.']
+  syntax: ['The Eiffel Tower is 324 meters tall.']
+  safety: []
+Fusion locked segments: ['The Eiffel Tower is 324 meters tall.', 'The Eiffel Tower is 324 meters tall.', 'The Eiffel Tower is 324 meters tall.']
+Fusion pruned segments: []
+Final fused text:
+ The Eiffel Tower is 324 meters tall. The Eiffel Tower is 324 meters tall. The Eiffel Tower is 324 meters tall.
